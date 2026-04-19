@@ -1,0 +1,26 @@
+course_id,name,credits,semester_offered,priority,prerequisites
+ENGR099,Engineering Seminar,0,fall,1,
+ENGR100,Engineering Design Experience,1,fall,1,
+MATH201,Calculus I,1,both,1,
+MATH202,Calculus II,1,both,1,MATH201
+MATH211,Calculus III,1,both,2,MATH202
+MATH241,Discrete Mathematics,1,both,2,MATH202
+PHYS211,Physics I,1,both,1,MATH201
+PHYS212,Physics II,1,both,1,PHYS211;MATH202
+ECEG100,Foundations of ECE,1,spring,1,MATH201
+ECEG200,Individual Development,0.25,spring,1,
+ECEG201,Intro to ECE Design,0.5,both,2,ECEG100
+ECEG210,Circuit Theory and Application,1,fall,2,ECEG100
+ECEG230,Intro to Engineering Programming,0.5,fall,2,ECEG100
+ECEG241,Foundations of Digital Systems,0.5,fall,2,ECEG100
+ECEG247,Embedded Systems,1,spring,2,ECEG230;ECEG241
+ECEG270,Signals and Systems Theory,1,spring,2,ECEG210;MATH202
+ECEG301,Praxis of Engineering Design,0.5,both,3,ECEG201
+ECEG350,Electronics I,1,fall,3,ECEG210
+ECEG370,Probabilistic System and Data Analysis,1,fall,3,ECEG270
+ECEG400,ECE Capstone Design I,1,fall,4,ECEG301
+ECEG401,ECE Capstone Design II,1,spring,4,ECEG400
+ECEG472,Digital Signals and Communications,1,spring,3,ECEG270
+CSCI203,Introduction to Computer Science,1,both,1,
+CSCI204,Data Structures and Algorithms,1,both,2,CSCI203
+CSCI205,Software Engineering and Design,1,both,3,CSCI204
